@@ -27,6 +27,9 @@ See [Architecture](Architecture).
   id bands). Read this to add runes from another module.
 - **[Deploy & verify](Deploy-And-Verify)** — applying SQL, the engraver NPC,
   the `.rune` test command, and confirming it loaded.
+- **[Addon UI](Addon-Ui)** — the optional in-game panel: the `RUNE`
+  addon-message protocol and the pure-C++ server side (the client addon,
+  *RuneEngraver*, is a separate repo).
 - **[Gotchas & troubleshooting](Gotchas)** — the hard-won lessons, in one place.
 
 ## At a glance
